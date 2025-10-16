@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">Navio</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Navigation Lab</string>
+    <string name="home_subtitle">Explore Android navigation patterns</string>
+    <string name="menu_start_activity">Start Activity</string>
+    <string name="menu_start_activity_desc">Explicit Intent demo</string>
+    <string name="menu_send_data">Send Data</string>
+    <string name="menu_send_data_desc">Pass data between screens</string>
+    <string name="menu_back_stack">Back Stack</string>
+    <string name="menu_back_stack_desc">Multi-step navigation</string>
+    <string name="menu_activity_fragment">Activity + Fragment</string>
+    <string name="menu_activity_fragment_desc">Bottom navigation hub</string>
+    <string name="try_demo">Try Demo</string>
+
+    <!-- Activity A/B -->
+    <string name="activity_a_title">Activity A</string>
+    <string name="activity_a_desc">This is the first screen. Tap the button below to navigate to Activity B using an explicit Intent.</string>
+    <string name="open_detail">Open Detail (via Intent)</string>
+    <string name="activity_b_title">Activity B</string>
+    <string name="activity_b_success">Success!</string>
+    <string name="activity_b_desc">You\'ve navigated here from Activity A using an explicit Intent. This demonstrates the basic navigation pattern in Android.</string>
+
+    <!-- Activity C/D -->
+    <string name="activity_c_title">Activity C</string>
+    <string name="activity_c_desc">Fill in your information below and send it to the next screen.</string>
+    <string name="label_name">Name</string>
+    <string name="label_student_id">Student ID</string>
+    <string name="hint_name">Enter your name</string>
+    <string name="hint_student_id">Enter your student ID</string>
+    <string name="send_to_detail">Send to Detail</string>
+    <string name="activity_d_title">Activity D</string>
+    <string name="activity_d_subtitle">Data Received</string>
+    <string name="resend_edit">Resend / Edit</string>
+
+    <!-- Back Stack -->
+    <string name="step_title">Step %1$d of 3</string>
+    <string name="step_desc">You\'re now at Step %1$d. The back stack contains %2$d screen(s). Tap Continue to add another screen to the stack.</string>
+    <string name="continue_step">Continue to Step %1$d</string>
+    <string name="step_final_desc">You\'ve reached the final step! The back stack now has 3 screens. Tap \'Clear to Home\' to demonstrate popUpTo behavior.</string>
+    <string name="clear_to_home">Clear to Home</string>
+    <string name="back_stack_state">Back Stack State</string>
+    <string name="stack_info">Current: Step %1$d\nStack depth: %2$d</string>
+
+    <!-- Hub (Activity + Fragment) -->
+    <string name="hub_title">Dashboard</string>
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_messages">Messages</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Dashboard Fragment -->
+    <string name="dashboard_welcome">Welcome to Dashboard</string>
+    <string name="dashboard_desc">This is a fragment inside an Activity, demonstrating the classic Activity+Fragment pattern with bottom navigation.</string>
+    <string name="stat_views">1,234\nViews</string>
+    <string name="stat_engagement">89%\nEngagement</string>
+    <string name="stat_growth">+12%\nGrowth</string>
+
+    <!-- Messages Fragment -->
+    <string name="messages_title">Messages</string>
+    <string name="message_item_1">Team Update</string>
+    <string name="message_preview_1">Project milestone completed</string>
+    <string name="message_item_2">Reminder</string>
+    <string name="message_preview_2">Don\'t forget the meeting tomorrow</string>
+
+    <!-- Message Detail -->
+    <string name="message_detail_title">Message Detail</string>
+    <string name="message_detail_content">Full message content would appear here. This demonstrates fragment-to-fragment navigation within the same Activity.</string>
+
+    <!-- Profile Fragment -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_name">John Doe</string>
+    <string name="profile_id">ID: 230104040215</string>
+    <string name="profile_section_info">Information</string>
+    <string name="profile_email">Email: john.doe@example.com</string>
+    <string name="profile_phone">Phone: +62 812 3456 7890</string>
+    <string name="profile_section_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="error_empty_field">This field cannot be empty</string>
+    <string name="error_invalid_student_id">Student ID must be 12 digits</string>
+</resources>

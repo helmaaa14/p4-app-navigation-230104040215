@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">Navio</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Lab Navigasi</string>
+    <string name="home_subtitle">Jelajahi pola navigasi Android</string>
+    <string name="menu_start_activity">Mulai Activity</string>
+    <string name="menu_start_activity_desc">Demo Intent eksplisit</string>
+    <string name="menu_send_data">Kirim Data</string>
+    <string name="menu_send_data_desc">Kirim data antar layar</string>
+    <string name="menu_back_stack">Back Stack</string>
+    <string name="menu_back_stack_desc">Navigasi bertingkat</string>
+    <string name="menu_activity_fragment">Activity + Fragment</string>
+    <string name="menu_activity_fragment_desc">Hub navigasi bawah</string>
+    <string name="try_demo">Coba Demo</string>
+
+    <!-- Activity A/B -->
+    <string name="activity_a_title">Activity A</string>
+    <string name="activity_a_desc">Ini adalah layar pertama. Ketuk tombol di bawah untuk navigasi ke Activity B menggunakan Intent eksplisit.</string>
+    <string name="open_detail">Buka Detail (via Intent)</string>
+    <string name="activity_b_title">Activity B</string>
+    <string name="activity_b_success">Berhasil!</string>
+    <string name="activity_b_desc">Anda telah navigasi ke sini dari Activity A menggunakan Intent eksplisit. Ini mendemonstrasikan pola navigasi dasar di Android.</string>
+
+    <!-- Activity C/D -->
+    <string name="activity_c_title">Activity C</string>
+    <string name="activity_c_desc">Isi informasi Anda di bawah dan kirim ke layar berikutnya.</string>
+    <string name="label_name">Nama</string>
+    <string name="label_student_id">NIM</string>
+    <string name="hint_name">Masukkan nama Anda</string>
+    <string name="hint_student_id">Masukkan NIM Anda</string>
+    <string name="send_to_detail">Kirim ke Detail</string>
+    <string name="activity_d_title">Activity D</string>
+    <string name="activity_d_subtitle">Data Diterima</string>
+    <string name="resend_edit">Kirim Ulang / Edit</string>
+
+    <!-- Back Stack -->
+    <string name="step_title">Langkah %1$d dari 3</string>
+    <string name="step_desc">Anda sekarang di Langkah %1$d. Back stack berisi %2$d layar. Ketuk Lanjut untuk menambah layar lain ke stack.</string>
+    <string name="continue_step">Lanjut ke Langkah %1$d</string>
+    <string name="step_final_desc">Anda telah mencapai langkah akhir! Back stack sekarang memiliki 3 layar. Ketuk \'Bersihkan ke Home\' untuk demonstrasi perilaku popUpTo.</string>
+    <string name="clear_to_home">Bersihkan ke Home</string>
+    <string name="back_stack_state">Status Back Stack</string>
+    <string name="stack_info">Saat ini: Langkah %1$d\nKedalaman stack: %2$d</string>
+
+    <!-- Hub (Activity + Fragment) -->
+    <string name="hub_title">Dasbor</string>
+    <string name="tab_dashboard">Dasbor</string>
+    <string name="tab_messages">Pesan</string>
+    <string name="tab_profile">Profil</string>
+
+    <!-- Dashboard Fragment -->
+    <string name="dashboard_welcome">Selamat Datang di Dasbor</string>
+    <string name="dashboard_desc">Ini adalah fragment di dalam Activity, mendemonstrasikan pola klasik Activity+Fragment dengan navigasi bawah.</string>
+    <string name="stat_views">1.234\nTayangan</string>
+    <string name="stat_engagement">89%\nKeterlibatan</string>
+    <string name="stat_growth">+12%\nPertumbuhan</string>
+
+    <!-- Messages Fragment -->
+    <string name="messages_title">Pesan</string>
+    <string name="message_item_1">Update Tim</string>
+    <string name="message_preview_1">Pencapaian proyek selesai</string>
+    <string name="message_item_2">Pengingat</string>
+    <string name="message_preview_2">Jangan lupa rapat besok</string>
+
+    <!-- Message Detail -->
+    <string name="message_detail_title">Detail Pesan</string>
+    <string name="message_detail_content">Konten pesan lengkap akan muncul di sini. Ini mendemonstrasikan navigasi fragment-ke-fragment dalam Activity yang sama.</string>
+
+    <!-- Profile Fragment -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_name">John Doe</string>
+    <string name="profile_id">ID: 230104040215</string>
+    <string name="profile_section_info">Informasi</string>
+    <string name="profile_email">Email: john.doe@example.com</string>
+    <string name="profile_phone">Telepon: +62 812 3456 7890</string>
+    <string name="profile_section_settings">Pengaturan</string>
+
+    <!-- Common -->
+    <string name="back">Kembali</string>
+    <string name="error_empty_field">Kolom ini tidak boleh kosong</string>
+    <string name="error_invalid_student_id">NIM harus 12 digit</string>
+</resources>
